@@ -1,0 +1,18 @@
+stackexchange|Cloudflare|https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array
+g2|DataDome+CF|https://www.g2.com/products/slack/reviews
+glassdoor|Cloudflare|https://www.glassdoor.com/Overview/Working-at-Nokia-EI_IE3494.11,16.htm
+crunchbase|Cloudflare|https://www.crunchbase.com/organization/supercell
+zillow|PerimeterX|https://www.zillow.com/homes/Seattle-WA_rb/
+reuters|DataDome|https://www.reuters.com/technology/
+leboncoin|DataDome|https://www.leboncoin.fr/recherche?category=2
+nike|Akamai|https://www.nike.com/w/mens-shoes-nik1zy7ok
+zalando|Akamai|https://www.zalando.fi/miesten-kengat/
+reddit|Reddit|https://www.reddit.com/r/webscraping/top/?t=month
+x|X login wall|https://x.com/nokia
+instagram|IG login wall|https://www.instagram.com/nokia/
+medium|Cloudflare|https://medium.com/tag/web-scraping
+bloomberg|PerimeterX|https://www.bloomberg.com/technology
+indeed|Cloudflare|https://www.indeed.com/jobs?q=data+engineer&l=Helsinki
+canadagoose|Kasada|https://www.canadagoose.com/us/en/shop/mens/
+tori|unknown|https://www.tori.fi/recommerce/forsale/search?q=polkupyora
+hs|paywall|https://www.hs.fi/talous/

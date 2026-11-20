@@ -1,0 +1,5 @@
+.env
+*.bak*
+bench/out-*/
+__pycache__/
+.DS_Store
